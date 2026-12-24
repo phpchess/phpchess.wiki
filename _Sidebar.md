@@ -1,1 +1,1 @@
-<http://www.phpchess.com>
+<http://www.phpchess.org>
